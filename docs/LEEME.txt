@@ -1,0 +1,19 @@
+PON AQUI EL PDF DE LAS REGLAS DE JUEGO (un solo archivo .pdf en esta carpeta)
+
+Documento: "Reglas de Juego 2026/27" del IFAB (International Football Association Board).
+Es publico y gratuito. Opciones de descarga:
+
+1. Pagina oficial del IFAB: https://theifab.com/  -> Laws of the game -> PDF Downloads
+   (idioma: es). Prefieran la version de PAGINAS SENCILLAS.
+2. Copia en espanol de la RFEF:
+   https://rfef.es/sites/default/files/reglas_de_juego_2026_27_compr_0.pdf
+
+CUIDADO con la version "paginas dobles" (double pages): cada hoja del PDF trae dos paginas
+impresas una al lado de la otra y el texto sale mezclado. Si al correr
+
+    docker compose exec app python -m app.ingest --dry-run
+
+el numero de paginas es la mitad de lo esperado o los fragmentos de muestra salen revueltos,
+cambien de PDF (o prueben EXTRACT_MODE=layout en .env).
+
+Si el PDF se publica con otro nombre, no importa: la app usa el primer .pdf de esta carpeta.

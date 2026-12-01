@@ -1,0 +1,5 @@
+psycopg[binary]>=3.2
+pgvector>=0.3
+google-genai>=1.0
+pypdf>=4.0
+numpy>=1.26

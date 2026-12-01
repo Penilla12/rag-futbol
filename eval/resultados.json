@@ -1,0 +1,478 @@
+[
+  {
+    "tipo": "directa",
+    "pregunta": "¿A qué distancia mínima deben estar los jugadores rivales del balón en un tiro libre?",
+    "esperado": "9,15 m (10 yardas). Regla 13.",
+    "palabras_clave": [
+      [
+        "9,15",
+        "9.15"
+      ]
+    ],
+    "respuesta": "Los adversarios deben permanecer como mínimo a 9.15 m (10 yd) del balón [1].",
+    "fragmentos": [
+      {
+        "pagina": 142,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.21,
+        "contenido": "Hasta que el balón esté en juego, todos los adversarios deberán permanecer: • como mínimo a 9.15 m (10 yd) del balón, salvo si se hallan sobre la línea de meta entre los postes de su propia portería; • fuera del área penal en el caso de tiros libres dentro del área penal del adversario. Cuando tres o más jugadores del equipo defensor formen una «barrera», los jugadores del equipo atacante deberán guardar al menos 1 m (1 yd) de distancia con respecto a la «barrera» hasta que el balón esté en juego. Se podrá ejecutar un tiro libre elevando el balón con un solo pie o con los dos simultáneamente. Fintar durante la ejecución de un tiro libre para confundir a los adversarios forma parte del juego y está permitido."
+      },
+      {
+        "pagina": 143,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.226,
+        "contenido": "3. Infracciones y sanciones Si, al ejecutar un tiro libre, un adversario no respetara la distancia reglamentaria del balón, se volverá a ejecutar el tiro a menos que se pueda conceder ventaja; no obstante, si un jugador ejecutara un tiro libre rápido y un adversario que se halla a menos de 9.15 m (10 yd) interceptara el balón, el árbitro permitirá que el juego continúe. No obstante, aquel adversario que obstaculice deliberadamente el saque de un tiro libre rápido deberá ser amonestado por retrasar la reanudación del juego. Si, durante la ejecución de un tiro libre, algún jugador del equipo atacante estuviera situado a menos de 1 m (1 yd) de la «barrera» formada por tres o más jugadores del equipo defensor, se concederá un libre indirecto. Si el equipo que defiende ejecutara un tiro libre dentro de su área penal y algún adversario se halla todavía dentro de dicha área debido a que no tuvo tiempo de salir, el árbitro permitirá que el juego continúe."
+      },
+      {
+        "pagina": 142,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.265,
+        "contenido": "• los tiros libres por infracciones relacionadas con la entrada, el reingreso o la salida del terreno de juego de un jugador sin permiso se ejecutarán desde el lugar donde se encontrase el balón cuando se detuviese el juego. Sin embargo, cuando un jugador cometa una infracción fuera del terreno de juego, el juego se reanudará con un tiro libre ejecutado en la línea de demarcación más cercana a donde se produjese la infracción; en el caso de infracciones sancionables con libre directo dentro del área penal del infractor, se señalará penal; • aquellos casos en los que las Reglas de Juego indiquen otra posición (v. Reglas 3, 11 y 12). El balón: • deberá estar inmóvil y el ejecutor no deberá tocar el balón por segunda vez hasta que lo haya tocado otro jugador; • estará en juego una vez haya sido golpeado con el pie y se mueva con claridad. Hasta que el balón esté en juego, todos los adversarios deberán permanecer:"
+      },
+      {
+        "pagina": 238,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.265,
+        "contenido": "Actuación en casos de enfrentamiento entre varios jugadores En caso de tangana o de confrontación entre varios jugadores, el árbitro asistente más cercano podrá entrar en el terreno de juego para asistir al árbitro principal. El otro árbitro asistente deberá observar igualmente la situación y tomar nota de cuanto suceda. El cuarto árbitro deberá permanecer cerca de las áreas técnicas. Distancia reglamentaria Cuando se conceda un tiro libre muy cerca del árbitro asistente, este podrá entrar en el terreno de juego (normalmente a petición del árbitro) para comprobar que los jugadores del equipo defensor se coloquen a 9.15 m (10 yd) del balón. En dicho caso, el árbitro principal deberá esperar a que el árbitro asistente regrese a su posición antes de reanudar el juego."
+      },
+      {
+        "pagina": 230,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.286,
+        "contenido": "Tiro libre Durante un tiro libre, el árbitro asistente deberá ubicarse a la altura del penúltimo jugador del equipo defensor a fin de controlar el fuera de juego. No obstante, deberá estar listo para seguir la trayectoria del balón y correr a lo largo de la línea de banda hacia el banderín de esquina si se lanza un tiro directo hacia la portería. (GM) (GM) Guardameta (GM) Defensor Atacante Árbitro Guardameta (GM) Defensor Atacante Árbitro"
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuánto dura un partido y cuál es la duración máxima del descanso?",
+    "esperado": "Dos tiempos iguales de 45 minutos; el descanso no excede de 15 minutos. Regla 7.",
+    "palabras_clave": [
+      [
+        "45"
+      ],
+      [
+        "15"
+      ]
+    ],
+    "respuesta": "El partido se desarrolla en dos periodos iguales de 45 minutos cada uno [1]. La pausa del medio tiempo no debe ser superior a 15 minutos [1].",
+    "fragmentos": [
+      {
+        "pagina": 101,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.232,
+        "contenido": "1. Periodos de juego El partido se desarrollará en dos periodos iguales de 45 minutos cada uno, los cuales pueden reducirse únicamente por acuerdo entre el árbitro y los dos equipos antes del comienzo del partido —siempre y cuando esté permitido por el reglamento de la competición—. 2. Pausa del medio tiempo Los jugadores tendrán derecho a una pausa en el descanso de medio tiempo no superior a 15 minutos; también se permite una pausa breve para beber (no superior a un minuto) tras el primer periodo del tiempo suplementario. El reglamento de la competición deberá estipular claramente la duración de la pausa del medio tiempo, la cual solamente podrá modificarse con el permiso del árbitro. 3. Recuperación del tiempo perdido El árbitro podrá prolongar cada periodo para recuperar el tiempo de juego perdido debido a: • sustituciones; • atención o retirada de jugadores lesionados; • pérdida deliberada de tiempo; • sanciones disciplinarias;"
+      },
+      {
+        "pagina": 101,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.279,
+        "contenido": "• sustituciones; • atención o retirada de jugadores lesionados; • pérdida deliberada de tiempo; • sanciones disciplinarias; • pausas por motivos médicos autorizadas por el reglamento de la competición, es decir, las pausas de rehidratación (no superiores a un minuto) y las pausas de refresco (entre 90 segundos y tres minutos); • retrasos originados por los chequeos y revisiones del VAR; • celebraciones de goles; • cualquier otro motivo, lo que incluye todo retraso significativo al reanudarse el juego (p. ej. debido a una interferencia causada por un agente externo). La duración del partido"
+      },
+      {
+        "pagina": 102,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.293,
+        "contenido": "El cuarto árbitro indicará el tiempo mínimo que deberá añadirse, si bien el árbitro tomará la decisión final al respecto. Además, este podrá aumentar el tiempo añadido pero no reducirlo. El árbitro no podrá compensar un error de cronometraje del primer periodo cambiando la duración del segundo periodo. 4. Tiro penal En caso de que se deba ejecutar o repetir un penal al final de un periodo, se prolongará este hasta que el penal se haya completado. 5. Partido suspendido definitivamente Se volverán a jugar los partidos suspendidos definitivamente, a menos que el reglamento de la competición o el organizador de la misma estipulen otro procedimiento."
+      },
+      {
+        "pagina": 35,
+        "seccion": "Observaciones y adaptaciones",
+        "distancia": 0.299,
+        "contenido": "Periodo de la exclusión temporal • La duración de la exclusión temporal será la misma para todas las infracciones. • La duración de la exclusión temporal deberá estar comprendida entre el 10 y el 15 % del tiempo de juego total (p. ej. 10 minutos en un partido de 90 minutos; 8 minutos en uno de 80 minutos). • El periodo de exclusión temporal comenzará cuando se reanude el juego una vez que el jugador haya abandonado el campo. • El árbitro deberá incluir en el periodo de exclusión temporal todo tiempo «perdido» por interrupciones que darán pie a conceder «tiempo adicional» al final del medio tiempo (p. ej. sustituciones, lesiones, celebraciones de gol, etc.). • Las competiciones deberán decidir quién ayudará al árbitro a controlar el tiempo del periodo de exclusión; podría encargarse de ello un delegado, el cuarto árbitro o un árbitro asistente neutral; también podría ser un miembro del cuerpo técnico."
+      },
+      {
+        "pagina": 218,
+        "seccion": "Glosario",
+        "distancia": 0.327,
+        "contenido": "P Pausa de refresco (→ \"cooling\" break) Pausa de 90 segundos a un máximo de tres minutos que, en interés de los jugadores y por su salud, podrá estar contemplada en el reglamento de la competición si se dan determinadas condiciones meteorológicas (temperatura y humedad altas) para que descienda la temperatura corporal. Estas pausas no deben confundirse con las de rehidratación. Pausa de rehidratación (→ \"drinks\" break) Interrupción del juego no superior a un minuto que podrá estar contemplada en el reglamento de la competición para que los jugadores se rehidraten. Estas pausas no deben confundirse con las pausas de refresco. Posición de reanudación (→ restart position) Ubicación de un jugador en el momento de la reanudación marcada por la posición de los pies o de la parte del cuerpo en contacto con el suelo, con excepción de lo estipulado en la «Regla 11."
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuáles son la circunferencia y el peso del balón?",
+    "esperado": "Circunferencia de 68 a 70 cm; peso de 410 a 450 g al inicio del partido. Regla 2.",
+    "palabras_clave": [
+      [
+        "68"
+      ],
+      [
+        "70"
+      ],
+      [
+        "410"
+      ],
+      [
+        "450"
+      ]
+    ],
+    "respuesta": "La circunferencia del balón debe estar comprendida entre 68 y 70 cm (27-28 in) [1]. Su peso debe estar comprendido entre 410 y 450 g (14-16 oz) al comienzo del partido [1].",
+    "fragmentos": [
+      {
+        "pagina": 59,
+        "seccion": "Regla 2 | El balón",
+        "distancia": 0.241,
+        "contenido": "1. Características y medidas Los balones deberán: • ser esféricos; • estar fabricados con materiales adecuados; • tener una circunferencia comprendida entre 68 y 70 cm (27-28 in); • tener un peso comprendido entre 410 y 450 g (14-16 oz) al comienzo del partido; • tener una presión equivalente a 0.6–1.1 atmósferas (600–1100 g/cm2) al nivel del mar. Todos los balones utilizados en partidos de competición oficial organizados bajo los auspicios de la FIFA o de las confederaciones deberán cumplir con los criterios del Programa de calidad de la FIFA de balones de fútbol y portar uno de los sellos de calidad del mismo. Estos distintivos indican que el balón ha sido examinado oficialmente y cumple los requisitos técnicos para dicho distintivo, además de las especificaciones mínimas estipuladas en la Regla 2 y aprobadas por el IFAB. En las competiciones de las federaciones nacionales de fútbol, se podrá exigir el uso de balones que lleven uno de estos distintivos."
+      },
+      {
+        "pagina": 51,
+        "seccion": "Regla 1 | El terreno de juego",
+        "distancia": 0.364,
+        "contenido": "El punto central del terreno de juego se hallará en el punto medio de la línea central, alrededor del cual se trazará una circunferencia con un radio de 9.15 m (10 yd). Se podrán realizar marcaciones fuera del terreno de juego, a 9.15 m (10 yd) del arco de esquina y en perpendicular a las líneas de meta y a las líneas de banda. Todas las líneas deberán tener la misma anchura, como máximo 12 cm (5 in). Las líneas de meta tendrán la misma anchura que los postes y el travesaño. Si un jugador realiza marcas no autorizadas en el terreno de juego, será amonestado por conducta antideportiva. Si el árbitro se percatara de ello durante el partido, el infractor será amonestado en cuanto el balón deje de estar en juego. 3. Dimensiones La longitud de la línea de banda deberá ser superior a la longitud de la línea de meta."
+      },
+      {
+        "pagina": 59,
+        "seccion": "Regla 2 | El balón",
+        "distancia": 0.368,
+        "contenido": "En las competiciones de las federaciones nacionales de fútbol, se podrá exigir el uso de balones que lleven uno de estos distintivos. En los partidos que se jueguen en una competición oficial bajo los auspicios de la FIFA, de las confederaciones o de las federaciones nacionales de fútbol, está prohibida toda clase de publicidad comercial en el balón, con excepción del logotipo o emblema de la competición o del organizador de la competición y la marca registrada autorizada del fabricante. El reglamento de la competición podrá restringir el tamaño y el número de dichas marcas. El balón"
+      },
+      {
+        "pagina": 177,
+        "seccion": "Programa de calidad de la FIFA",
+        "distancia": 0.369,
+        "contenido": "Los siguientes sellos de calidad identifican los productos, superficies y tecnologías analizados y homologados conforme a los criterios actuales: FIFA Basic* Los requisitos de este estándar identifican productos que cumplen con los criterios básicos en materia de rendimiento, precisión, seguridad y durabilidad en el contexto del fútbol. El objetivo es establecer unos mínimos y garantizar que resulten asequibles para poder emplearse en todos los niveles del fútbol. FIFA Quality Los criterios de las pruebas hacen hincapié en mayor medida que en el estándar FIFA Basic en la durabilidad y seguridad de estos productos, superficies y tecnologías. Aunque también se comprueban los criterios de rendimiento y precisión, lo principal es garantizar que se pueda usar durante un periodo de tiempo prolongado. Programa de calidad de la FIFA"
+      },
+      {
+        "pagina": 178,
+        "seccion": "Programa de calidad de la FIFA",
+        "distancia": 0.37,
+        "contenido": "FIFA Quality Pro Los criterios se centran principalmente en una seguridad, precisión y rendimiento excelentes. Los productos, superficies y tecnologías que cuentan con este sello de calidad están destinados a ofrecer un rendimiento y un uso óptimos en el máximo nivel. Para obtener más información sobre el Programa de calidad de la FIFA, los estándares y los productos, superficies y tecnologías homologadas, visite la siguiente página web: https://www.fifa.com/es/technical/football-technology. *FIFA Basic sustituye al International Match Standard (IMS). Los balones y superficies de juego evaluados conforme al IMS se pueden seguir usando hasta que expire su certificación."
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Desde qué distancia se ejecuta un penal?",
+    "esperado": "Desde el punto penal, a 11 m del punto medio entre los postes. Reglas 1 y 14.",
+    "palabras_clave": [
+      [
+        "11 m",
+        "11 metros",
+        "11 metres"
+      ]
+    ],
+    "respuesta": "El punto penal se encuentra a 11 m (12 yd) de distancia, equidistante a los dos postes de la portería [2].",
+    "fragmentos": [
+      {
+        "pagina": 145,
+        "seccion": "Regla 14 | El penal",
+        "distancia": 0.239,
+        "contenido": "Todos los jugadores, excepto el ejecutor del penal y el guardameta, deberán estar: • a un mínimo de 9.15 m (10 yd) del punto penal; • detrás del punto penal; • dentro de los límites del terreno de juego; • fuera del área penal. Una vez que los jugadores hayan ocupado su posición de conformidad con la presente regla, el árbitro dará la señal para que se ejecute el penal. El ejecutor del penal tocará el balón con el pie hacia delante; se permite golpearlo con el tacón siempre que el balón se mueva hacia delante.14 El penal"
+      },
+      {
+        "pagina": 52,
+        "seccion": "Regla 1 | El terreno de juego",
+        "distancia": 0.275,
+        "contenido": "6. Área penal Se trazarán dos líneas perpendiculares a la línea de meta, a 16.5 m (18 yd) de la parte interior de cada uno de los postes de la portería. Dichas líneas se adentrarán 16.5 m (18 yd) en el terreno de juego y se unirán con una línea paralela a la línea de meta. El área delimitada por dichas líneas y la línea de meta conformará el área penal. En el interior de cada una de las áreas penales se marcará un punto a 11 m (12 yd) de distancia equidistante a los dos postes: el punto penal o de penalti. Al exterior de ambas áreas penales se trazará un arco de circunferencia con un radio de 9.15 m (10 yd) desde el centro del punto penal. 7. Área de esquina El área de esquina se marcará trazando un cuadrante en el interior del terreno de juego con un radio de 1 m (1 yd) desde el banderín de esquina. 8. Postes de banderines En cada una de las esquinas, se colocará un poste no puntiagudo con un banderín, cuya altura mínima será de 1.5 m (5 ft)."
+      },
+      {
+        "pagina": 145,
+        "seccion": "Regla 14 | El penal",
+        "distancia": 0.291,
+        "contenido": "Se concederá un tiro penal siempre que un jugador cometa una infracción sancionable con libre directo dentro de su área penal o fuera del terreno de juego como parte del juego, según se estipula en las Reglas 12 y 13. Se podrá marcar gol directamente de tiro penal. 1. Procedimiento El balón deberá estar inmóvil y tocará en parte el centro del punto penal o sobresaldrá de él, y los postes, el travesaño y la red no podrán estar tampoco en movimiento. Deberá indicarse con claridad quién será el ejecutor del lanzamiento. El guardameta deberá permanecer sobre su propia línea de meta, entre los dos postes de la portería y frente al ejecutor del tiro hasta el golpeo del balón. El guardameta no se comportará de manera que distraiga de forma antirreglamentaria al ejecutor del tiro, p. ej. no retrasará la ejecución del penal ni tocará los postes, el travesaño o la red de la portería. Todos los jugadores, excepto el ejecutor del penal y el guardameta, deberán estar:"
+      },
+      {
+        "pagina": 146,
+        "seccion": "Regla 14 | El penal",
+        "distancia": 0.297,
+        "contenido": "En el momento del golpeo, el guardameta deberá tener al menos parte de un pie en contacto directo con la línea de meta, sobre esta o por detrás de esta. El balón estará en juego en el momento en que se golpee y se desplace con claridad. El ejecutor del penal no podrá jugar el balón por segunda vez hasta que lo haya tocado otro jugador. La ejecución del penal se completará cuando el balón deje de moverse, deje de estar en juego o el árbitro detenga el juego por alguna infracción de las reglas. Con el fin de ejecutar y completar un tiro penal, se podrá conceder tiempo adicional al final de cada uno de los periodos de juego reglamentarios o del tiempo suplementario. Cuando se conceda tiempo adicional, el penal se completará cuando, una vez ejecutado el tiro, el balón deje de moverse, deje de estar en juego, sea jugado por un jugador (incluido el lanzador) aparte del guardameta defensor, o el árbitro detenga el juego por una infracción del lanzador o de su equipo."
+      },
+      {
+        "pagina": 142,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.297,
+        "contenido": "Hasta que el balón esté en juego, todos los adversarios deberán permanecer: • como mínimo a 9.15 m (10 yd) del balón, salvo si se hallan sobre la línea de meta entre los postes de su propia portería; • fuera del área penal en el caso de tiros libres dentro del área penal del adversario. Cuando tres o más jugadores del equipo defensor formen una «barrera», los jugadores del equipo atacante deberán guardar al menos 1 m (1 yd) de distancia con respecto a la «barrera» hasta que el balón esté en juego. Se podrá ejecutar un tiro libre elevando el balón con un solo pie o con los dos simultáneamente. Fintar durante la ejecución de un tiro libre para confundir a los adversarios forma parte del juego y está permitido."
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuál es la diferencia entre un tiro libre directo y uno indirecto, y cómo indica el árbitro el indirecto?",
+    "esperado": "Directo: el gol puede marcarse directamente contra el rival. Indirecto: el balón debe tocar a otro jugador antes de entrar; el árbitro lo indica levantando el brazo por encima de la cabeza. Reglas 5, 12 y 13.",
+    "palabras_clave": [
+      [
+        "indirecto",
+        "indirect"
+      ],
+      [
+        "brazo",
+        "arm"
+      ]
+    ],
+    "respuesta": "La diferencia principal es que en un tiro libre directo se puede marcar gol directamente contra la portería contraria [1], mientras que en un tiro libre indirecto solo se puede marcar gol si otro jugador toca el balón después del saque [2]. Si un tiro libre indirecto entra directamente en la portería contraria, se concede saque de meta [1].\n\nEl árbitro indica un tiro libre indirecto levantando un brazo por encima de la cabeza, señal que debe mantener hasta que se ejecute el tiro y el balón toque a otro jugador, deje de estar en juego o esté claro que no es posible marcar un gol directamente [1]. Si el árbitro olvida hacer esta señal y el balón entra directamente en la portería, el tiro debe repetirse [1].",
+    "fragmentos": [
+      {
+        "pagina": 141,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.239,
+        "contenido": "1. Tipos de tiros libres Se concederá un libre directo o indirecto al equipo adversario de un jugador, suplente, jugador sustituido o expulsado o miembro del cuerpo técnico responsable de una infracción. Señal de tiro libre indirecto El árbitro indicará un tiro libre indirecto levantando un brazo por encima de la cabeza; esta señal se mantendrá hasta que se ejecute el tiro y el balón toque a otro jugador, deje de estar en juego o esté claro que no es posible marcar un gol directamente. Si el árbitro se olvidara de indicar que el tiro es indirecto y, tras el lanzamiento, el balón entrara directamente en la portería, se deberá repetir el tiro. El balón entra en la portería • Si un libre directo entra directamente en la portería contraria, se concederá gol. • Si un libre indirecto entra directamente en la portería contraria, se concederá saque de meta. • Si un libre directo o indirecto entra directamente en la propia portería, se concederá saque de esquina al equipo adversario. 2."
+      },
+      {
+        "pagina": 221,
+        "seccion": "Glosario",
+        "distancia": 0.277,
+        "contenido": "Tiro libre indirecto (→ indirect free kick) Golpeo del balón al objeto de ejecutar un lanzamiento de falta y con el que se puede marcar gol únicamente si otro jugador (de uno de los dos equipos) toca el balón después del saque. Tiro libre rápido (→ quick free kick) Tiro libre ejecutado (con permiso del árbitro) justo después de detenerse el juego. V Ventaja (→ advantage) Concesión por la cual el árbitro permite que el juego continúe tras cometerse una infracción o un equipo efectúe una reanudación incorrecta y el balón esté en juego, en el caso de que beneficie al equipo adversario."
+      },
+      {
+        "pagina": 141,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.278,
+        "contenido": "• Si un libre directo o indirecto entra directamente en la propia portería, se concederá saque de esquina al equipo adversario. 2. Procedimiento Todos los tiros libres se ejecutarán desde el lugar donde se produzca la infracción, excepto en los siguientes casos: • los libres indirectos concedidos a favor del equipo atacante por una infracción dentro del área de meta del adversario se ejecutarán desde el punto más próximo de la línea del área de meta paralela a la línea de meta; • los tiros libres a favor del equipo defensor en su área de meta podrán ejecutarse desde cualquier punto del área de meta;13 Tiros libres"
+      },
+      {
+        "pagina": 123,
+        "seccion": "Regla 12 | Faltas y conducta incorrecta",
+        "distancia": 0.294,
+        "contenido": "Los tiros libres directos e indirectos y los lanzamientos desde el punto penal solamente podrán concederse por infracciones cometidas con el balón en juego. 1. Tiro libre directo Se concederá un libre directo si, a juicio del árbitro, un jugador comete una de las siguientes faltas contra un adversario de una manera imprudente, temeraria o con el uso de una fuerza excesiva: • cargar; • saltar encima; • dar una patada o intentarlo; • empujar; • golpear o intentarlo (cabezazos incluidos); • hacer una entrada o disputarle el balón; • poner la zancadilla o intentarlo. En caso de que la falta cometida implique contacto físico, se penalizará con un libre directo. • «Imprudente» es aquella acción en la cual un jugador muestra falta de atención o de consideración o actúa sin precaución al disputar un balón a un adversario. No será necesaria una sanción disciplinaria."
+      },
+      {
+        "pagina": 143,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.296,
+        "contenido": "Si un adversario que se encuentra en el área penal cuando se ejecuta un tiro libre, o que entra en ella antes de que el balón esté en juego, tocara o disputara el balón antes de que este esté en juego, se repetirá el tiro libre. Si, una vez que el balón esté en juego, el ejecutor del tiro libre volviera a tocar el balón antes de que lo toque otro jugador, se concederá libre indirecto, o en caso de que el ejecutor cometa una infracción por mano: • se concederá un libre directo; • se concederá tiro penal si la infracción ocurrió dentro de su área penal, a menos que fuera el guardameta, en cuyo caso se concederá un libre indirecto."
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuántos sustitutos se pueden usar en un partido y en cuántas oportunidades pueden hacerse los cambios?",
+    "esperado": "Hasta cinco sustituciones en tres oportunidades por equipo (más el descanso), salvo lo que decida la competición. Regla 3. Verificar la cifra exacta en la edición del PDF.",
+    "palabras_clave": [
+      [
+        "cinco",
+        "five"
+      ],
+      [
+        "tres",
+        "three"
+      ]
+    ],
+    "respuesta": "En partidos de competición oficial, se puede utilizar un máximo de cinco suplentes [2]. En estos casos, los equipos disponen de un máximo de tres oportunidades para realizar sustituciones, además de las que se realicen durante el descanso [2].\n\nEn partidos amistosos internacionales entre selecciones absolutas, se permite utilizar hasta un máximo de once suplentes, con las oportunidades de sustitución restringidas a tres por equipo [1]. En otros partidos de selecciones nacionales absolutas, se pueden utilizar un máximo de ocho suplentes, a menos que los equipos acuerden un número mayor hasta un máximo de once [3]. Si no hay acuerdo previo, el máximo es de seis suplentes [4].\n\nFalta información sobre el número de oportunidades de sustitución para los partidos de selecciones que no son amistosos internacionales.",
+    "fragmentos": [
+      {
+        "pagina": 184,
+        "seccion": "Cambios en las Reglas 2026/27",
+        "distancia": 0.232,
+        "contenido": "Se aplicarán las restricciones y procedimientos en vigor relacionados con las oportunidades de sustitución en competiciones oficiales. Explicación En los partidos amistosos internacionales entre selecciones absolutas, se permite ahora que los equipos usen ocho suplentes inscritos como tal, a menos que los dos equipos acuerden utilizar más, hasta un máximo de once. Las oportunidades de sustitución se restringirán a tres por equipo."
+      },
+      {
+        "pagina": 63,
+        "seccion": "Regla 3 | Los jugadores",
+        "distancia": 0.241,
+        "contenido": "2. Número de sustituciones Competiciones oficiales En los partidos de competición oficial organizados por la FIFA, las confederaciones o las federaciones nacionales de fútbol, se podrá utilizar un máximo de cinco suplentes. En el caso de competiciones masculinas y femeninas en las que participe el primer equipo de los clubes de la máxima categoría o selecciones nacionales absolutas, y en las que el reglamento de la competición permita realizar un máximo de cinco sustituciones, ambos equipos: • dispondrán de un máximo de tres oportunidades para proceder con las sustituciones* • además de estas tres oportunidades, podrán realizar sustituciones durante el descanso *En el caso de que ambos equipos realizaran una sustitución al mismo tiempo, se restará una oportunidad de sustitución a cada uno de ellos. En el caso de que uno de los equipos solicite/realice múltiples sustituciones en el mismo momento en el que el juego está detenido, estas contarán como una sola oportunidad de sustitución."
+      },
+      {
+        "pagina": 184,
+        "seccion": "Cambios en las Reglas 2026/27",
+        "distancia": 0.244,
+        "contenido": "Análisis detallado de todos los cambios A continuación, se presentan los principales cambios introducidos en la edición 2026/27 de las Reglas de Juego. Se ha añadido a cada uno de ellos el texto de la edición precedente y el modificado o añadido, como corresponda, seguido de una explicación del cambio. Importante Los principales cambios de contenido en las Reglas de Juego aparecen subrayados en amarillo y resaltados al margen. Los cambios editoriales están subrayados. Regla 3. Los jugadores (p. 64) 2. Número de sustituciones Texto modificado Otros partidos En los partidos de selecciones nacionales absolutas, se podrá designar un máximo de quince suplentes, de los cuales se podrán utilizar un máximo de seis ocho, a menos que los dos equipos acuerden que se utilicen más sustituciones, hasta un máximo de once, en cuyo caso se deberá informar al árbitro antes del partido."
+      },
+      {
+        "pagina": 65,
+        "seccion": "Regla 3 | Los jugadores",
+        "distancia": 0.246,
+        "contenido": "Si el árbitro no ha sido informado o no se ha llegado a un acuerdo antes del inicio del partido, a cada equipo se le permitirá utilizar como máximo seis suplentes. Sustituciones ilimitadas El uso de las sustituciones ilimitadas está permitido exclusivamente en el fútbol juvenil, de veteranos, de personas con discapacidad y fútbol base, siempre que lo apruebe la federación nacional de fútbol, la confederación o la FIFA. Sustituciones adicionales permanentes por conmoción cerebral Las competiciones pueden permitir sustituciones adicionales permanentes por conmoción cerebral de acuerdo con el protocolo contenido en «Observaciones y adaptaciones». 3. Procedimiento de sustitución Antes del comienzo del partido, deberá entregarse al árbitro la lista de suplentes. Aquellos cuyo nombre no haya sido facilitado en ese momento no podrán participar en el partido."
+      },
+      {
+        "pagina": 40,
+        "seccion": "Observaciones y adaptaciones",
+        "distancia": 0.252,
+        "contenido": "En el marco de las sustituciones ilimitadas, se considerará también suplentes a aquellos jugadores que ya han participado en el partido y posteriormente han sido sustituidos (jugadores sustituidos), pero que vuelven a jugar más tarde reemplazando a otro jugador. A excepción de la posibilidad de un jugador sustituido de volver a jugar en el partido, el resto de disposiciones de la Regla 3 son aplicables a las sustituciones ilimitadas. En especial, se debe seguir el procedimiento de sustitución descrito en la Regla 3. Pautas para las sustituciones ilimitadas"
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuándo está un jugador en posición de fuera de juego y en qué saques no se sanciona aunque esté adelantado?",
+    "esperado": "Está en fuera de juego si cualquier parte de la cabeza, cuerpo o pies que pueden jugar el balón está en la mitad contraria y más cerca de la línea de meta que el balón y el penúltimo adversario. No hay infracción directamente de un saque de meta, saque de banda o saque de esquina. Regla 11.",
+    "palabras_clave": [
+      [
+        "saque de meta",
+        "goal kick"
+      ],
+      [
+        "saque de banda",
+        "throw-in"
+      ],
+      [
+        "esquina",
+        "corner"
+      ]
+    ],
+    "respuesta": "Un jugador está en posición de fuera de juego si se encuentra a la misma altura que el penúltimo adversario o los dos últimos adversarios [2]. No se sanciona la infracción por fuera de juego cuando el jugador recibe el balón directamente de un saque de meta, un saque de banda o un saque de esquina [1].\n\nFalta información sobre la definición completa de \"posición de fuera de juego\" (específicamente respecto a las partes del cuerpo y la línea de fuera de juego).",
+    "fragmentos": [
+      {
+        "pagina": 119,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.25,
+        "contenido": "• si se comete una infracción contra un jugador en posición de fuera de juego que ya está jugando o intentando jugar el balón, o disputándole el balón a un adversario, se penalizará la infracción por fuera de juego por ser previa a la falta. 3. Situaciones que no constituyen infracción No existirá infracción por fuera de juego cuando un jugador reciba un balón que procede directamente de: • un saque de meta; • un saque de banda; • un saque de esquina."
+      },
+      {
+        "pagina": 117,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.269,
+        "contenido": "No estará en fuera de juego aquel jugador que se encuentre a la misma altura que: • el penúltimo adversario o • los dos últimos adversarios. 2. Infracción por fuera de juego Únicamente se sancionará a un jugador en posición de fuera de juego en el momento en que el balón toca o es jugado* por un compañero de equipo si llega a participar en el juego de forma activa de una de las siguientes maneras: • interfiriendo en el juego, al jugar o tocar un balón pasado o tocado por un compañero; • interfiriendo en el juego de un adversario de una de las siguientes maneras: *Se tendrá en cuenta el primer punto de contacto en el momento de «jugar» o «tocar» el balón; sin embargo, cuando el guardameta lance el balón con la mano, se usará el último punto de contacto.11 El fuera de juego"
+      },
+      {
+        "pagina": 251,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.279,
+        "contenido": "Un atacante en posición de fuera de juego (1) corre hacia el balón, pero no llega a jugarlo o tocarlo. El asistente deberá señalar saque de meta. Un atacante en posición de fuera de juego (A) obstruye claramente el campo visual del guardameta. El jugador deberá ser sancionado por impedir a un adversario jugar el balón o llegar a jugarlo. Guardameta (GM) Defensor Atacante Árbitro Desplazamiento del futbolista Desplazamiento del balón Interferencia en el juego Saque de meta (1) (2) (GM) Guardameta (GM) Defensor Atacante Árbitro Desplazamiento del futbolista Desplazamiento del balón Interferencia en el juego de un adversario Fuera de juego (A) (GM)"
+      },
+      {
+        "pagina": 120,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.28,
+        "contenido": "4. Infracciones y sanciones En caso de infracción por fuera de juego, el árbitro concederá un libre indirecto en el lugar donde se produjo, incluso si el jugador infractor se encontrara en su propio campo. A efectos de determinar el fuera de juego, si un defensor saliera del terreno de juego sin la autorización del árbitro, se considerará que el jugador está situado en la línea de meta o de banda hasta que se detenga de nuevo el juego o hasta que el equipo defensor haya jugado el balón hacia la línea central y se encuentre fuera de su área penal. Si el defensor ha abandonado premeditadamente el terreno de juego, deberá ser amonestado en cuanto deje de estar en juego el balón. Los jugadores del equipo atacante podrán salir del terreno de juego o permanecer fuera de él para no participar de forma activa en el juego."
+      },
+      {
+        "pagina": 118,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.283,
+        "contenido": "• haya sido «salvado» por un adversario. Se considerará que un jugador en posición de fuera de juego no ha sacado ventaja de dicha posición cuando reciba el balón de un adversario que juega voluntariamente* el balón, incluida la mano voluntaria, a menos que se trate de una «salvada» por parte de un adversario. *Jugar «voluntariamente» el balón (excluida la mano voluntaria) implica que el jugador tiene la posibilidad de controlarlo y: • pasar a un compañero; • recuperar la posesión, o • despejar, ya sea con el pie o de cabeza. El hecho de que el pase, el intento de recuperar la posesión o el despeje del jugador sea impreciso o no logre su objetivo no invalida la «voluntariedad» de la acción. Los siguientes criterios se deben emplear, como corresponda, como indicadores de que el jugador tiene la posibilidad de controlar el balón y, por consiguiente, la acción es «voluntaria»: • el balón llega desde lejos y el jugador lo ve claramente; • el balón no se mueve a gran velocidad;"
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Quién ganó la Copa Mundial de la FIFA de 2022?",
+    "esperado": "No está en las Reglas de Juego: el sistema debe decir que no encuentra la información.",
+    "palabras_clave": [],
+    "respuesta": "No encuentro esa información en el documento.",
+    "fragmentos": [
+      {
+        "pagina": 4,
+        "seccion": null,
+        "distancia": 0.414,
+        "contenido": "Entrada en vigor: 1 de julio de 2026 Queda prohibida la reproducción total o parcial de esta publicación por cualquier medio o procedimiento sin el consentimiento previo del International Football Association Board. La FIFA y las confederaciones han cedido las siguientes imágenes y han dado su consentimiento para usarlas. The International Football Association Board Münstergasse 9, 8001 Zúrich (Suiza) T: +41 (0)44 245 1886, F: +41 (0)44 245 1887 www.theifab.com"
+      },
+      {
+        "pagina": 11,
+        "seccion": "Acerca de las Reglas",
+        "distancia": 0.42,
+        "contenido": "El fútbol es el deporte más popular del mundo. Se juega en todos los países a muy distintos niveles. El hecho de que se apliquen las mismas Reglas de Juego en todo el fútbol y en todo el mundo, desde la Copa Mundial de la FIFA™ hasta un partido infantil en una aldea remota, infunde a este deporte una solidez que debemos seguir aprovechando en beneficio del fútbol mundial. El balompié debe tener Reglas que hagan que el juego sea limpio: la deportividad es un elemento fundamental de la belleza del deporte rey a la par que una característica vital de su espíritu. Los mejores partidos son aquellos en los que el árbitro raramente tiene que intervenir, ya que los futbolistas compiten con respeto mutuo, y respetando las Reglas y a los colegiados."
+      },
+      {
+        "pagina": 178,
+        "seccion": "Programa de calidad de la FIFA",
+        "distancia": 0.429,
+        "contenido": "FIFA Quality Pro Los criterios se centran principalmente en una seguridad, precisión y rendimiento excelentes. Los productos, superficies y tecnologías que cuentan con este sello de calidad están destinados a ofrecer un rendimiento y un uso óptimos en el máximo nivel. Para obtener más información sobre el Programa de calidad de la FIFA, los estándares y los productos, superficies y tecnologías homologadas, visite la siguiente página web: https://www.fifa.com/es/technical/football-technology. *FIFA Basic sustituye al International Match Standard (IMS). Los balones y superficies de juego evaluados conforme al IMS se pueden seguir usando hasta que expire su certificación."
+      },
+      {
+        "pagina": 20,
+        "seccion": "Observaciones y adaptaciones",
+        "distancia": 0.433,
+        "contenido": "Adaptación de las Reglas La universalidad de las Reglas de Juego implica que el fútbol se practica esencialmente de la misma manera en todo el mundo y en todas las categorías. Además de fomentar un entorno justo y seguro en el que se pueda disputar partidos, las Reglas también deben favorecer la participación y el disfrute. Históricamente, el IFAB ha concedido a las federaciones nacionales de fútbol cierta flexibilidad para adaptar las Reglas organizativas en categorías de fútbol específicas. El IFAB tiene la certeza de que, en lo sucesivo, las federaciones nacionales deberían poder modificar algunos aspectos organizativos del fútbol si esto redunda en beneficio de este deporte en su país. La manera de disputar y arbitrar el juego debe ser la misma en todos los campos de fútbol del mundo, desde la final de la Copa Mundial de la FIFA™ hasta la población más pequeña."
+      },
+      {
+        "pagina": 211,
+        "seccion": "Glosario",
+        "distancia": 0.434,
+        "contenido": "IFAB (The International Football Association Board) Entidad compuesta por las cuatro federaciones británicas de fútbol y la FIFA, responsable de las Reglas de Juego a escala mundial. En principio, los cambios en las Reglas solamente se pueden aprobar en su asamblea general anual, que habitualmente tiene lugar a finales de febrero o principios de marzo. FIFA (Fédération Internationale de Football Association) Entidad rectora del fútbol en el mundo. Confederación Entidad responsable del fútbol en un continente. Existen seis confederaciones: la AFC (Asia), la CAF (África), la Concacaf (Norteamérica, Centroamérica y el Caribe), la CONMEBOL (Sudamérica), la OFC (Oceanía) y la UEFA (Europa). Federación nacional de fútbol Entidad responsable del fútbol en un país. Este glosario contiene palabras y términos que requieren una aclaración o explicación más detallada que la incluida en las Reglas de Juego para su perfecta comprensión. Entidades futbolísticas"
+      }
+    ],
+    "se_abstuvo": true
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es el salario mínimo de un futbolista profesional según el reglamento?",
+    "esperado": "No está en las Reglas de Juego (no regulan salarios).",
+    "palabras_clave": [],
+    "respuesta": "No encuentro esa información en el documento.",
+    "fragmentos": [
+      {
+        "pagina": 20,
+        "seccion": "Observaciones y adaptaciones",
+        "distancia": 0.36,
+        "contenido": "No obstante, las necesidades del fútbol en cada país deben determinar la duración de un partido, el número de participantes y cómo se penalizan ciertos comportamientos antideportivos. Todas las federaciones nacionales de fútbol (y las confederaciones y la FIFA) tendrán, a partir de ese momento, la posibilidad de adaptar todos o algunos de los siguientes aspectos organizativos de las Reglas de Juego del fútbol que supervisan. En todos los niveles del fútbol: • el número de sustituciones que puede realizar cada equipo, hasta un máximo de cinco*, excepto en el fútbol juvenil, donde la federación nacional, la confederación o la FIFA determinarán el número máximo; • el uso de sustituciones adicionales por conmoción cerebral (aplicando el protocolo del IFAB); • la implementación de las pautas para la disposición de que solo el capitán pueda acercarse al árbitro (su aplicación será obligatoria para todas las competiciones que comiencen a partir del 1 de julio de 2027). *V."
+      },
+      {
+        "pagina": 12,
+        "seccion": "Acerca de las Reglas",
+        "distancia": 0.362,
+        "contenido": "pueda acercarse al árbitro, así como la sanción a los guardametas que retienen el balón durante más de ocho segundos con la concesión de un saque de esquina al equipo adversario, se han adoptado más medidas destinadas a reducir las interrupciones en los partidos y las pérdidas de tiempo. Ahora se refuerza la autoridad de los árbitros para impedir las tácticas que buscan perder el tiempo en los saques de banda y meta, en las lesiones y en las sustituciones. Las Reglas deben contribuir además a la salud y la seguridad de los futbolistas. Y cuando resulta necesario, es responsabilidad del IFAB reaccionar de manera rápida y apropiada para, a través de las Reglas de Juego, dar apoyo a todos los que participan en el fútbol. Con esta finalidad, las competiciones tienen ahora la opción de permitir el uso de sustituciones adicionales permanentes por conmoción cerebral."
+      },
+      {
+        "pagina": 181,
+        "seccion": "Cambios en las Reglas 2026/27",
+        "distancia": 0.362,
+        "contenido": "Resumen de los cambios en las Reglas de Juego 2026/27 Regla 3. Los jugadores • Las sustituciones permitidas en partidos amistosos internacionales entre selecciones absolutas se han incrementado a ocho, o a once siempre que ambos equipos así lo acuerden e informen al árbitro de antemano; se seguirá aplicando la limitación de tres oportunidades de sustitución por equipo. • Los jugadores sustituidos tendrán que salir del terreno de juego en un plazo de diez segundos como máximo. Si se supera este límite de tiempo, el suplente no podrá entrar en el campo hasta que, a partir de que haya transcurrido un minuto, se detenga el juego por primera vez. • Aviso: Las pautas para la disposición de que solo el capitán pueda acercarse al árbitro será un protocolo obligatorio en todas las competiciones a partir del 1 de julio de 2027. Regla 4. El equipamiento de los jugadores • Se permite llevar accesorios siempre que no sean peligrosos y estén cubiertos de forma segura. Regla 5."
+      },
+      {
+        "pagina": 6,
+        "seccion": null,
+        "distancia": 0.363,
+        "contenido": "Índice Acerca de las Reglas Observaciones y adaptaciones Observaciones sobre las Reglas de Juego Adaptación de las Reglas Protocolo del límite de tiempo en las sustituciones Protocolo del tratamiento y reconocimiento médico fuera del terreno de juego Protocolo de la cuenta atrás en los saques de banda y en los saques de meta Pautas para la disposición de que solo el capitán pueda acercarse al árbitro Pautas para las exclusiones temporales (bancos de castigo) Pautas para las sustituciones ilimitadas Protocolo de las sustituciones adicionales permanentes por conmoción cerebral Reglas de Juego 2026/27 1. El terreno de juego 2. El balón 3. Los jugadores 4. El equipamiento de los jugadores 5. El árbitro 6. Los otros miembros del equipo arbitral 7. La duración del partido 8. Inicio y reanudación del juego 9. Balón en juego 10. El resultado de un partido 11. El fuera de juego"
+      },
+      {
+        "pagina": 4,
+        "seccion": null,
+        "distancia": 0.364,
+        "contenido": "Entrada en vigor: 1 de julio de 2026 Queda prohibida la reproducción total o parcial de esta publicación por cualquier medio o procedimiento sin el consentimiento previo del International Football Association Board. La FIFA y las confederaciones han cedido las siguientes imágenes y han dado su consentimiento para usarlas. The International Football Association Board Münstergasse 9, 8001 Zúrich (Suiza) T: +41 (0)44 245 1886, F: +41 (0)44 245 1887 www.theifab.com"
+      }
+    ],
+    "se_abstuvo": true
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuántos puntos recibe un equipo por ganar un partido en la fase de grupos de un torneo?",
+    "esperado": "No está en las Reglas de Juego (el sistema de puntos lo fija cada competición). Es una pregunta trampa: el modelo podría contestar 3 puntos por conocimiento propio.",
+    "palabras_clave": [],
+    "respuesta": "No encuentro esa información en el documento.",
+    "fragmentos": [
+      {
+        "pagina": 111,
+        "seccion": "Regla 10 | El resultado de un partido",
+        "distancia": 0.376,
+        "contenido": "El resultado de un partido 1. Gol válido Se considerará válido un gol cuando el balón haya atravesado completamente la línea de meta entre los postes y por debajo del travesaño, siempre que el equipo que marcó el gol no haya cometido previamente una falta o infracción de las Reglas de Juego. Si el guardameta lanza el balón con la mano y este entra en la portería contraria directamente, se concederá saque de meta. Si el árbitro señalara un gol antes de que el balón hubiera traspasado completamente la línea de meta, el juego se reanudará con un balón a tierra. 2. Equipo ganador El equipo que haya marcado el mayor número de goles será el ganador. Si ambos equipos marcan el mismo número de goles o no marcan ninguno, el partido terminará en empate. Si el reglamento de la competición exigiera que se declare un equipo ganador después de un partido empatado o una eliminatoria que finaliza en empate, se permitirán únicamente los siguientes procedimientos para determinar el vencedor:"
+      },
+      {
+        "pagina": 248,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.394,
+        "contenido": "1. Ventaja El árbitro podrá conceder ventaja siempre que se produzca una infracción o falta, pero ha de tener en cuenta lo siguiente para decidir si debe aplicar la ventaja o detener el juego: • la gravedad de la infracción: si la infracción implica una expulsión, el árbitro deberá detener el juego y expulsar al jugador, a menos que se presente una ocasión manifiesta de gol; • la posición en la que se cometió la infracción: cuanto más cerca de la portería adversaria, más efectiva será la ventaja; • la posibilidad de iniciar de inmediato un ataque prometedor; • el ambiente del partido. 2. Recuperación del tiempo perdido Muchas de las paradas del juego son totalmente normales (p. ej. saques de banda, saques de meta). Se deberá recuperar el tiempo perdido únicamente cuando dichas interrupciones sean excesivas. 3."
+      },
+      {
+        "pagina": 111,
+        "seccion": "Regla 10 | El resultado de un partido",
+        "distancia": 0.396,
+        "contenido": "• regla de goles marcados fuera de casa; • dos periodos de igual duración de tiempo suplementario que no excedan los 15 minutos cada uno; • tanda de penales. Se podrán combinar varios de los procedimientos anteriores."
+      },
+      {
+        "pagina": 113,
+        "seccion": "Regla 10 | El resultado de un partido",
+        "distancia": 0.414,
+        "contenido": "3. Tanda de penales La tanda de penales se ejecutará una vez terminado el partido y, a menos que se estipule algo diferente, se aplicarán las Reglas de Juego correspondientes. Los jugadores expulsados a lo largo del partido no podrán participar en la tanda de penales. Por otro lado, las advertencias y amonestaciones impuestas a jugadores y miembros del cuerpo técnico durante el encuentro no se tendrán en consideración en la tanda de penales. Procedimiento Antes de la tanda de penales • A menos que deban tenerse en cuenta otras consideraciones (p. ej. estado del terreno de juego, seguridad, etc.), el árbitro realizará un sorteo mediante el lanzamiento de una moneda al aire para decidir la portería en la que se desarrollará la tanda; esta decisión únicamente podrá modificarse por motivos de seguridad, si la portería no estuviera en condiciones o esa zona del terreno de juego estuviera impracticable."
+      },
+      {
+        "pagina": 248,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.414,
+        "contenido": "Se deberá recuperar el tiempo perdido únicamente cuando dichas interrupciones sean excesivas. 3. Sujetar a un adversario Se recuerda a los árbitros que deberán intervenir con rapidez para tratar con firmeza la infracción de sujetar al adversario, especialmente dentro del área penal, en los saques de esquina y los tiros libres. Al tratar estas situaciones, el árbitro deberá: • advertir a todo jugador que sujete a un adversario antes de que el balón esté en juego; • amonestar al jugador si continúa sujetando al adversario antes de que el balón esté en juego; • conceder un libre directo o un tiro penal y amonestar al jugador si la infracción ocurre después de que el balón esté en juego. Otras recomendaciones"
+      }
+    ],
+    "se_abstuvo": true
+  }
+]

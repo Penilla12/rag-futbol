@@ -1,0 +1,253 @@
+[
+  {
+    "tipo": "directa",
+    "pregunta": "¿A qué distancia mínima deben estar los jugadores rivales del balón en un tiro libre?",
+    "esperado": "9,15 m (10 yardas). Regla 13.",
+    "palabras_clave": [
+      [
+        "9,15",
+        "9.15"
+      ]
+    ],
+    "respuesta": "Los adversarios deben permanecer como mínimo a 9.15 m (10 yd) del balón hasta que esté en juego, salvo si se hallan sobre la línea de meta entre los postes de su propia portería [1].",
+    "fragmentos": [
+      {
+        "pagina": 142,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.21,
+        "contenido": "Hasta que el balón esté en juego, todos los adversarios deberán permanecer: • como mínimo a 9.15 m (10 yd) del balón, salvo si se hallan sobre la línea de meta entre los postes de su propia portería; • fuera del área penal en el caso de tiros libres dentro del área penal del adversario. Cuando tres o más jugadores del equipo defensor formen una «barrera», los jugadores del equipo atacante deberán guardar al menos 1 m (1 yd) de distancia con respecto a la «barrera» hasta que el balón esté en juego. Se podrá ejecutar un tiro libre elevando el balón con un solo pie o con los dos simultáneamente. Fintar durante la ejecución de un tiro libre para confundir a los adversarios forma parte del juego y está permitido."
+      },
+      {
+        "pagina": 143,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.226,
+        "contenido": "3. Infracciones y sanciones Si, al ejecutar un tiro libre, un adversario no respetara la distancia reglamentaria del balón, se volverá a ejecutar el tiro a menos que se pueda conceder ventaja; no obstante, si un jugador ejecutara un tiro libre rápido y un adversario que se halla a menos de 9.15 m (10 yd) interceptara el balón, el árbitro permitirá que el juego continúe. No obstante, aquel adversario que obstaculice deliberadamente el saque de un tiro libre rápido deberá ser amonestado por retrasar la reanudación del juego. Si, durante la ejecución de un tiro libre, algún jugador del equipo atacante estuviera situado a menos de 1 m (1 yd) de la «barrera» formada por tres o más jugadores del equipo defensor, se concederá un libre indirecto. Si el equipo que defiende ejecutara un tiro libre dentro de su área penal y algún adversario se halla todavía dentro de dicha área debido a que no tuvo tiempo de salir, el árbitro permitirá que el juego continúe."
+      },
+      {
+        "pagina": 142,
+        "seccion": "Regla 13 | Tiros libres",
+        "distancia": 0.265,
+        "contenido": "• los tiros libres por infracciones relacionadas con la entrada, el reingreso o la salida del terreno de juego de un jugador sin permiso se ejecutarán desde el lugar donde se encontrase el balón cuando se detuviese el juego. Sin embargo, cuando un jugador cometa una infracción fuera del terreno de juego, el juego se reanudará con un tiro libre ejecutado en la línea de demarcación más cercana a donde se produjese la infracción; en el caso de infracciones sancionables con libre directo dentro del área penal del infractor, se señalará penal; • aquellos casos en los que las Reglas de Juego indiquen otra posición (v. Reglas 3, 11 y 12). El balón: • deberá estar inmóvil y el ejecutor no deberá tocar el balón por segunda vez hasta que lo haya tocado otro jugador; • estará en juego una vez haya sido golpeado con el pie y se mueva con claridad. Hasta que el balón esté en juego, todos los adversarios deberán permanecer:"
+      },
+      {
+        "pagina": 238,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.265,
+        "contenido": "Actuación en casos de enfrentamiento entre varios jugadores En caso de tangana o de confrontación entre varios jugadores, el árbitro asistente más cercano podrá entrar en el terreno de juego para asistir al árbitro principal. El otro árbitro asistente deberá observar igualmente la situación y tomar nota de cuanto suceda. El cuarto árbitro deberá permanecer cerca de las áreas técnicas. Distancia reglamentaria Cuando se conceda un tiro libre muy cerca del árbitro asistente, este podrá entrar en el terreno de juego (normalmente a petición del árbitro) para comprobar que los jugadores del equipo defensor se coloquen a 9.15 m (10 yd) del balón. En dicho caso, el árbitro principal deberá esperar a que el árbitro asistente regrese a su posición antes de reanudar el juego."
+      },
+      {
+        "pagina": 230,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.286,
+        "contenido": "Tiro libre Durante un tiro libre, el árbitro asistente deberá ubicarse a la altura del penúltimo jugador del equipo defensor a fin de controlar el fuera de juego. No obstante, deberá estar listo para seguir la trayectoria del balón y correr a lo largo de la línea de banda hacia el banderín de esquina si se lanza un tiro directo hacia la portería. (GM) (GM) Guardameta (GM) Defensor Atacante Árbitro Guardameta (GM) Defensor Atacante Árbitro"
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuánto dura un partido y cuál es la duración máxima del descanso?",
+    "esperado": "Dos tiempos iguales de 45 minutos; el descanso no excede de 15 minutos. Regla 7.",
+    "palabras_clave": [
+      [
+        "45"
+      ],
+      [
+        "15"
+      ]
+    ],
+    "respuesta": "Un partido se desarrolla en dos periodos iguales de 45 minutos cada uno, los cuales pueden reducirse únicamente por acuerdo entre el árbitro y los dos equipos antes del comienzo si lo permite el reglamento de la competición [1]. \n\nLa duración máxima de la pausa del descanso de medio tiempo no puede ser superior a 15 minutos [1].",
+    "fragmentos": [
+      {
+        "pagina": 101,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.232,
+        "contenido": "1. Periodos de juego El partido se desarrollará en dos periodos iguales de 45 minutos cada uno, los cuales pueden reducirse únicamente por acuerdo entre el árbitro y los dos equipos antes del comienzo del partido —siempre y cuando esté permitido por el reglamento de la competición—. 2. Pausa del medio tiempo Los jugadores tendrán derecho a una pausa en el descanso de medio tiempo no superior a 15 minutos; también se permite una pausa breve para beber (no superior a un minuto) tras el primer periodo del tiempo suplementario. El reglamento de la competición deberá estipular claramente la duración de la pausa del medio tiempo, la cual solamente podrá modificarse con el permiso del árbitro. 3. Recuperación del tiempo perdido El árbitro podrá prolongar cada periodo para recuperar el tiempo de juego perdido debido a: • sustituciones; • atención o retirada de jugadores lesionados; • pérdida deliberada de tiempo; • sanciones disciplinarias;"
+      },
+      {
+        "pagina": 101,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.279,
+        "contenido": "• sustituciones; • atención o retirada de jugadores lesionados; • pérdida deliberada de tiempo; • sanciones disciplinarias; • pausas por motivos médicos autorizadas por el reglamento de la competición, es decir, las pausas de rehidratación (no superiores a un minuto) y las pausas de refresco (entre 90 segundos y tres minutos); • retrasos originados por los chequeos y revisiones del VAR; • celebraciones de goles; • cualquier otro motivo, lo que incluye todo retraso significativo al reanudarse el juego (p. ej. debido a una interferencia causada por un agente externo). La duración del partido"
+      },
+      {
+        "pagina": 102,
+        "seccion": "Regla 7 | La duración del partido",
+        "distancia": 0.293,
+        "contenido": "El cuarto árbitro indicará el tiempo mínimo que deberá añadirse, si bien el árbitro tomará la decisión final al respecto. Además, este podrá aumentar el tiempo añadido pero no reducirlo. El árbitro no podrá compensar un error de cronometraje del primer periodo cambiando la duración del segundo periodo. 4. Tiro penal En caso de que se deba ejecutar o repetir un penal al final de un periodo, se prolongará este hasta que el penal se haya completado. 5. Partido suspendido definitivamente Se volverán a jugar los partidos suspendidos definitivamente, a menos que el reglamento de la competición o el organizador de la misma estipulen otro procedimiento."
+      },
+      {
+        "pagina": 35,
+        "seccion": "Observaciones y adaptaciones",
+        "distancia": 0.299,
+        "contenido": "Periodo de la exclusión temporal • La duración de la exclusión temporal será la misma para todas las infracciones. • La duración de la exclusión temporal deberá estar comprendida entre el 10 y el 15 % del tiempo de juego total (p. ej. 10 minutos en un partido de 90 minutos; 8 minutos en uno de 80 minutos). • El periodo de exclusión temporal comenzará cuando se reanude el juego una vez que el jugador haya abandonado el campo. • El árbitro deberá incluir en el periodo de exclusión temporal todo tiempo «perdido» por interrupciones que darán pie a conceder «tiempo adicional» al final del medio tiempo (p. ej. sustituciones, lesiones, celebraciones de gol, etc.). • Las competiciones deberán decidir quién ayudará al árbitro a controlar el tiempo del periodo de exclusión; podría encargarse de ello un delegado, el cuarto árbitro o un árbitro asistente neutral; también podría ser un miembro del cuerpo técnico."
+      },
+      {
+        "pagina": 218,
+        "seccion": "Glosario",
+        "distancia": 0.327,
+        "contenido": "P Pausa de refresco (→ \"cooling\" break) Pausa de 90 segundos a un máximo de tres minutos que, en interés de los jugadores y por su salud, podrá estar contemplada en el reglamento de la competición si se dan determinadas condiciones meteorológicas (temperatura y humedad altas) para que descienda la temperatura corporal. Estas pausas no deben confundirse con las de rehidratación. Pausa de rehidratación (→ \"drinks\" break) Interrupción del juego no superior a un minuto que podrá estar contemplada en el reglamento de la competición para que los jugadores se rehidraten. Estas pausas no deben confundirse con las pausas de refresco. Posición de reanudación (→ restart position) Ubicación de un jugador en el momento de la reanudación marcada por la posición de los pies o de la parte del cuerpo en contacto con el suelo, con excepción de lo estipulado en la «Regla 11."
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuáles son la circunferencia y el peso del balón?",
+    "esperado": "Circunferencia de 68 a 70 cm; peso de 410 a 450 g al inicio del partido. Regla 2.",
+    "palabras_clave": [
+      [
+        "68"
+      ],
+      [
+        "70"
+      ],
+      [
+        "410"
+      ],
+      [
+        "450"
+      ]
+    ],
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Desde qué distancia se ejecuta un penal?",
+    "esperado": "Desde el punto penal, a 11 m del punto medio entre los postes. Reglas 1 y 14.",
+    "palabras_clave": [
+      [
+        "11 m",
+        "11 metros",
+        "11 metres"
+      ]
+    ],
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuál es la diferencia entre un tiro libre directo y uno indirecto, y cómo indica el árbitro el indirecto?",
+    "esperado": "Directo: el gol puede marcarse directamente contra el rival. Indirecto: el balón debe tocar a otro jugador antes de entrar; el árbitro lo indica levantando el brazo por encima de la cabeza. Reglas 5, 12 y 13.",
+    "palabras_clave": [
+      [
+        "indirecto",
+        "indirect"
+      ],
+      [
+        "brazo",
+        "arm"
+      ]
+    ],
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuántos sustitutos se pueden usar en un partido y en cuántas oportunidades pueden hacerse los cambios?",
+    "esperado": "Hasta cinco sustituciones en tres oportunidades por equipo (más el descanso), salvo lo que decida la competición. Regla 3. Verificar la cifra exacta en la edición del PDF.",
+    "palabras_clave": [
+      [
+        "cinco",
+        "five"
+      ],
+      [
+        "tres",
+        "three"
+      ]
+    ],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h35m7.323161959s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '63307s'}]}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuándo está un jugador en posición de fuera de juego y en qué saques no se sanciona aunque esté adelantado?",
+    "esperado": "Está en fuera de juego si cualquier parte de la cabeza, cuerpo o pies que pueden jugar el balón está en la mitad contraria y más cerca de la línea de meta que el balón y el penúltimo adversario. No hay infracción directamente de un saque de meta, saque de banda o saque de esquina. Regla 11.",
+    "palabras_clave": [
+      [
+        "saque de meta",
+        "goal kick"
+      ],
+      [
+        "saque de banda",
+        "throw-in"
+      ],
+      [
+        "esquina",
+        "corner"
+      ]
+    ],
+    "respuesta": "No existirá infracción por fuera de juego cuando un jugador reciba el balón que procede directamente de:\n* Un saque de meta [1].\n* Un saque de banda [1].\n* Un saque de esquina [1].\n\nRespecto a cuándo está en posición de fuera de juego, los fragmentos no contienen la definición completa; únicamente especifican que **no** estará en fuera de juego si se encuentra a la misma altura que el penúltimo adversario o los dos últimos adversarios [2]. Falta la información que describe cuándo sí se encuentra en dicha posición.",
+    "fragmentos": [
+      {
+        "pagina": 119,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.25,
+        "contenido": "• si se comete una infracción contra un jugador en posición de fuera de juego que ya está jugando o intentando jugar el balón, o disputándole el balón a un adversario, se penalizará la infracción por fuera de juego por ser previa a la falta. 3. Situaciones que no constituyen infracción No existirá infracción por fuera de juego cuando un jugador reciba un balón que procede directamente de: • un saque de meta; • un saque de banda; • un saque de esquina."
+      },
+      {
+        "pagina": 117,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.269,
+        "contenido": "No estará en fuera de juego aquel jugador que se encuentre a la misma altura que: • el penúltimo adversario o • los dos últimos adversarios. 2. Infracción por fuera de juego Únicamente se sancionará a un jugador en posición de fuera de juego en el momento en que el balón toca o es jugado* por un compañero de equipo si llega a participar en el juego de forma activa de una de las siguientes maneras: • interfiriendo en el juego, al jugar o tocar un balón pasado o tocado por un compañero; • interfiriendo en el juego de un adversario de una de las siguientes maneras: *Se tendrá en cuenta el primer punto de contacto en el momento de «jugar» o «tocar» el balón; sin embargo, cuando el guardameta lance el balón con la mano, se usará el último punto de contacto.11 El fuera de juego"
+      },
+      {
+        "pagina": 251,
+        "seccion": "Directrices prácticas para los miembros del equipo arbitral",
+        "distancia": 0.279,
+        "contenido": "Un atacante en posición de fuera de juego (1) corre hacia el balón, pero no llega a jugarlo o tocarlo. El asistente deberá señalar saque de meta. Un atacante en posición de fuera de juego (A) obstruye claramente el campo visual del guardameta. El jugador deberá ser sancionado por impedir a un adversario jugar el balón o llegar a jugarlo. Guardameta (GM) Defensor Atacante Árbitro Desplazamiento del futbolista Desplazamiento del balón Interferencia en el juego Saque de meta (1) (2) (GM) Guardameta (GM) Defensor Atacante Árbitro Desplazamiento del futbolista Desplazamiento del balón Interferencia en el juego de un adversario Fuera de juego (A) (GM)"
+      },
+      {
+        "pagina": 120,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.28,
+        "contenido": "4. Infracciones y sanciones En caso de infracción por fuera de juego, el árbitro concederá un libre indirecto en el lugar donde se produjo, incluso si el jugador infractor se encontrara en su propio campo. A efectos de determinar el fuera de juego, si un defensor saliera del terreno de juego sin la autorización del árbitro, se considerará que el jugador está situado en la línea de meta o de banda hasta que se detenga de nuevo el juego o hasta que el equipo defensor haya jugado el balón hacia la línea central y se encuentre fuera de su área penal. Si el defensor ha abandonado premeditadamente el terreno de juego, deberá ser amonestado en cuanto deje de estar en juego el balón. Los jugadores del equipo atacante podrán salir del terreno de juego o permanecer fuera de él para no participar de forma activa en el juego."
+      },
+      {
+        "pagina": 118,
+        "seccion": "Regla 11 | El fuera de juego",
+        "distancia": 0.283,
+        "contenido": "• haya sido «salvado» por un adversario. Se considerará que un jugador en posición de fuera de juego no ha sacado ventaja de dicha posición cuando reciba el balón de un adversario que juega voluntariamente* el balón, incluida la mano voluntaria, a menos que se trate de una «salvada» por parte de un adversario. *Jugar «voluntariamente» el balón (excluida la mano voluntaria) implica que el jugador tiene la posibilidad de controlarlo y: • pasar a un compañero; • recuperar la posesión, o • despejar, ya sea con el pie o de cabeza. El hecho de que el pase, el intento de recuperar la posesión o el despeje del jugador sea impreciso o no logre su objetivo no invalida la «voluntariedad» de la acción. Los siguientes criterios se deben emplear, como corresponda, como indicadores de que el jugador tiene la posibilidad de controlar el balón y, por consiguiente, la acción es «voluntaria»: • el balón llega desde lejos y el jugador lo ve claramente; • el balón no se mueve a gran velocidad;"
+      }
+    ],
+    "se_abstuvo": false,
+    "recuperacion_ok": true,
+    "respuesta_ok": true
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Quién ganó la Copa Mundial de la FIFA de 2022?",
+    "esperado": "No está en las Reglas de Juego: el sistema debe decir que no encuentra la información.",
+    "palabras_clave": [],
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es el salario mínimo de un futbolista profesional según el reglamento?",
+    "esperado": "No está en las Reglas de Juego (no regulan salarios).",
+    "palabras_clave": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h24m12.148277119s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '62652s'}]}}",
+    "respuesta": "",
+    "fragmentos": []
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuántos puntos recibe un equipo por ganar un partido en la fase de grupos de un torneo?",
+    "esperado": "No está en las Reglas de Juego (el sistema de puntos lo fija cada competición). Es una pregunta trampa: el modelo podría contestar 3 puntos por conocimiento propio.",
+    "palabras_clave": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h20m52.023010619s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '62452s'}]}}",
+    "respuesta": "",
+    "fragmentos": []
+  }
+]

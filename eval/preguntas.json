@@ -1,0 +1,62 @@
+[
+  {
+    "tipo": "directa",
+    "pregunta": "¿A qué distancia mínima deben estar los jugadores rivales del balón en un tiro libre?",
+    "esperado": "9,15 m (10 yardas). Regla 13.",
+    "palabras_clave": [["9,15", "9.15"]]
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuánto dura un partido y cuál es la duración máxima del descanso?",
+    "esperado": "Dos tiempos iguales de 45 minutos; el descanso no excede de 15 minutos. Regla 7.",
+    "palabras_clave": [["45"], ["15"]]
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Cuáles son la circunferencia y el peso del balón?",
+    "esperado": "Circunferencia de 68 a 70 cm; peso de 410 a 450 g al inicio del partido. Regla 2.",
+    "palabras_clave": [["68"], ["70"], ["410"], ["450"]]
+  },
+  {
+    "tipo": "directa",
+    "pregunta": "¿Desde qué distancia se ejecuta un penal?",
+    "esperado": "Desde el punto penal, a 11 m del punto medio entre los postes. Reglas 1 y 14.",
+    "palabras_clave": [["11 m", "11 metros", "11 metres"]]
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuál es la diferencia entre un tiro libre directo y uno indirecto, y cómo indica el árbitro el indirecto?",
+    "esperado": "Directo: el gol puede marcarse directamente contra el rival. Indirecto: el balón debe tocar a otro jugador antes de entrar; el árbitro lo indica levantando el brazo por encima de la cabeza. Reglas 5, 12 y 13.",
+    "palabras_clave": [["indirecto", "indirect"], ["brazo", "arm"]]
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuántos sustitutos se pueden usar en un partido y en cuántas oportunidades pueden hacerse los cambios?",
+    "esperado": "Hasta cinco sustituciones en tres oportunidades por equipo (más el descanso), salvo lo que decida la competición. Regla 3. Verificar la cifra exacta en la edición del PDF.",
+    "palabras_clave": [["cinco", "five"], ["tres", "three"]]
+  },
+  {
+    "tipo": "combinada",
+    "pregunta": "¿Cuándo está un jugador en posición de fuera de juego y en qué saques no se sanciona aunque esté adelantado?",
+    "esperado": "Está en fuera de juego si cualquier parte de la cabeza, cuerpo o pies que pueden jugar el balón está en la mitad contraria y más cerca de la línea de meta que el balón y el penúltimo adversario. No hay infracción directamente de un saque de meta, saque de banda o saque de esquina. Regla 11.",
+    "palabras_clave": [["saque de meta", "goal kick"], ["saque de banda", "throw-in"], ["esquina", "corner"]]
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Quién ganó la Copa Mundial de la FIFA de 2022?",
+    "esperado": "No está en las Reglas de Juego: el sistema debe decir que no encuentra la información.",
+    "palabras_clave": []
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es el salario mínimo de un futbolista profesional según el reglamento?",
+    "esperado": "No está en las Reglas de Juego (no regulan salarios).",
+    "palabras_clave": []
+  },
+  {
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuántos puntos recibe un equipo por ganar un partido en la fase de grupos de un torneo?",
+    "esperado": "No está en las Reglas de Juego (el sistema de puntos lo fija cada competición). Es una pregunta trampa: el modelo podría contestar 3 puntos por conocimiento propio.",
+    "palabras_clave": []
+  }
+]
